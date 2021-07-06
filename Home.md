@@ -2,7 +2,7 @@
 
 This wiki should (hopefully) explain everything you will need to run your own Epic Scraper Bot.
 
-The [Setup Page](Setup.md) will guide you through the prerequisites and setup process.
+The [Setup Page](Setup) will guide you through the prerequisites and setup process.
 
 There is also some other information about ESB below that I wasn't sure where it should go - Main page seems like the most appropriate.
 
