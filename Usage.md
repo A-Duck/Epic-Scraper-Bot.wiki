@@ -25,10 +25,10 @@ If the server is password protected, ESB will prompt for the password when tryin
 
 ESB will prompt for a password and use the next message as the password, it doesn't matter who the message comes from.
 
-If an incorrect password is provided ESB will prompt again
+If an incorrect password is provided ESB will prompt again  
 ![Incorrect password prompt](Images/IncorrectPassword.png)
 
-After 3 failed attempts, ESB will end the registration process.
+After 3 failed attempts, ESB will end the registration process.  
 ![Too many failed attempts prompt](Images/TooManyAttempts.png)
 
 Once the correct password is entered, The chat is registered with the server and the currently knows free games are sent to the chat.  
