@@ -1,4 +1,4 @@
-# Setup
+# Prerequisites
 
 This page will guide you through the process of getting the necessary information for ESB to function.
 
