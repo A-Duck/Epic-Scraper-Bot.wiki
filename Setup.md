@@ -48,5 +48,5 @@ Once you have the following information, you can move onto the setup.
 
 The application can be run in 2 modes, as a Docker container or as a script directly on the machine.
 
-[Run as Docker](RunAsDocker.md)  
-[Run as Script](RunAsScript.md)
+[Run as Docker](RunAsDocker)  
+[Run as Script](RunAsScript)
