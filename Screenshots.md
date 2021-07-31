@@ -2,6 +2,10 @@
 
 Here are some screenshots of Epic Scraper Bot.
 
+## Notification Message
+---
+![Message](Images/Message.png)
+
 ## Registration
 ---
 ![Registration](Images/Registration.jpg)
