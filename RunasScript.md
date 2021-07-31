@@ -8,13 +8,11 @@ OS packages:
 
 Python Pckages:
   * requests
-  * Telegram
   * python-telegram-bot
-  * python-crontab
 
 The python packages can be installed with pip  
 ``` bash
-python -m pip install requests Telegram python-telegram-bot python-crontab
+python -m pip install -r requirements.txt
 ```
 
 ## Settings File (Settings.json)
