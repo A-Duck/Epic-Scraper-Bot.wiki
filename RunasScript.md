@@ -6,16 +6,17 @@ OS packages:
   * python3
   * cron
 
-Python Pckages:
+Python Packages:
   * requests
   * python-telegram-bot
+  * python-dotenv
 
 The python packages can be installed with pip  
 ``` bash
 python -m pip install -r requirements.txt
 ```
 
-## Settings File (Settings.json)
+## Settings File (.env)
 
 * **TG_Bot_ID:** This is the bot ID that you received from [@Botfather](https://t.me/botfather)
 * **SERVER_PASSWORD:** The value enteres here will be set as the registration password. If left blank; no password will be set.
@@ -24,12 +25,10 @@ python -m pip install -r requirements.txt
 ## Example
 ---
 
-``` json
-{
-    "TG_Bot_ID": "",
-    "SERVER_PASSWORD": "",
-    "CRON_SCHEDULE": "* 19 * * *"
-}
+``` ini
+TG_Bot_ID=""
+SERVER_PASSWORD=""
+CRON_SCHEDULE="* 19 * * *"
 ```
 
 ## Running the application
